@@ -1,2 +1,2 @@
 # FaithfullyFit
-Leisa Rees' training and meal app[
+Leisa Rees' training and meal app
